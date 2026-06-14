@@ -1,0 +1,91 @@
+1. The delivered source code contains exactly six pages: Landing, Dashboard, Game Detail, Incident, Maintenance, and About and Contact.
+
+2. The landing page displays a grid of six game cards.
+
+3. Each game card on the landing page displays the game name.
+
+4. Each game card on the landing page displays a game icon.
+
+5. Each game card on the landing page displays one status badge.
+
+6. The dashboard page displays six game status cards.
+
+7. Each game status card on the dashboard displays the game name, one status badge, the last checked time, and a link to the game detail page.
+
+8. The dashboard displays a scheduled maintenance panel.
+
+9. Each maintenance entry in the scheduled maintenance panel displays the game name, start time, end time, and affected region.
+
+10. Each maintenance entry in the scheduled maintenance panel displays a countdown timer in HH:MM:SS format based on static mock data.
+
+11. The dashboard displays a recent incident feed containing exactly five incident entries.
+
+12. Each incident entry in the recent incident feed displays the timestamp, game name, incident type, and current state.
+
+13. The game detail page displays one status badge for the game.
+
+14. The game detail page displays a regional status table with exactly four rows: India, NA, EU, and Japan.
+
+15. Each row in the regional status table displays the region name, a simulated latency value in milliseconds, and one status badge.
+
+16. The game detail page displays a downtime history table with exactly seven rows.
+
+17. Each row in the downtime history table displays the date, the duration of downtime in minutes, and the incident type.
+
+18. The game detail page displays the uptime percentage for the past thirty days as a single number.
+
+19. The game detail page displays a chart showing uptime data using static mock data.
+
+20. The incident page lists at least six incident entries.
+
+21. Each incident entry on the incident page displays the game name, incident title, severity level, start time, end time, and resolution status.
+
+22. The maintenance page lists at least six maintenance window entries.
+
+23. Each maintenance window entry on the maintenance page displays the game name, scheduled start time, scheduled end time, affected region, affected services, and current state.
+
+24. The current state value of every maintenance window entry is one of three values: Upcoming, In Progress, or Completed.
+
+25. The about and contact page contains an About section with a minimum of three sentences.
+
+26. The About section on the about and contact page contains a maximum of five sentences.
+
+27. The about and contact page contains a contact form with exactly three fields: name, email address, and message.
+
+28. The contact form contains a submit button.
+
+29. Every status badge across all six pages uses only the text value Online, Maintenance, or Outage.
+
+30. The Online status badge uses a green color.
+
+31. The Maintenance status badge uses a yellow color.
+
+32. The Outage status badge uses a red color.
+
+33. Every incident entry across all pages uses only the severity value Major or Minor.
+
+34. A sidebar navigation is present on the Dashboard page.
+
+35. A sidebar navigation is present on the Game Detail page.
+
+36. A sidebar navigation is present on the Incident page.
+
+37. A sidebar navigation is present on the Maintenance page.
+
+38. The sidebar contains exactly seven menu items.
+
+39. The entire application uses a dark color theme on all six pages.
+
+40. All six pages display correctly on mobile, tablet, and desktop screen sizes.
+
+41. The application includes data for exactly six games: BGMI, Valorant, CS2, Apex Legends, FIFA, and Fortnite.
+
+42. The application uses React with Next.js or React with Vite as the frontend framework.
+
+43. The application uses Tailwind CSS for styling.
+
+44. No external API calls are made to any game server or third-party service.
+
+45. The delivered source code opens in a browser without errors.
+
+46. A README.md file is included with instructions for running the project locally.

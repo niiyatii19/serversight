@@ -1,0 +1,20 @@
+ServerSight
+
+ServerSight is a web platform that allows gamers, esports organizers, and
+game studio operations teams to monitor the live service health of major
+online games in one place.
+
+The platform displays server status information, scheduled maintenance
+windows with countdown timers, regional latency indicators, and downtime
+history for the past seven days.
+
+Supported games include BGMI, Valorant, CS2, Apex Legends, FIFA, and
+Fortnite. Each game has a dedicated status card showing whether its servers
+are currently online, under maintenance, or experiencing an outage.
+
+The goal of ServerSight is to eliminate the need for players to check
+multiple Discord servers, Reddit threads, or official Twitter accounts to
+find out whether a game is playable at any given moment.
+
+The platform is built as a frontend-only web application using static demo
+data. No backend or live API integration is required.
